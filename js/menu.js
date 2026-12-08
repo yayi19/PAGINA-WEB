@@ -5,7 +5,7 @@ class MiMenu extends HTMLElement {
                 <ul>
                     <li><a href="index.html">incio</a></li>
                     <li><a href="./servicios.html">Servicios</a></li>
-                    <li><a href="#">Nosotros</a></li>
+                    <li><a href="./nosotros.html">Nosotros</a></li>
                     <li><a href="#">Contacto</a></li>
                 </ul>
             </nav>
