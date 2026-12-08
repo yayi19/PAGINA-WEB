@@ -1,8 +1,8 @@
 class MiMenu extends HTMLElement {
     connectedCallback(){
         this.innerHTML = `
-            <nav>
-                <ul>
+            <nav class="navbar">
+                <ul class="nav-links">
                     <li><a href="index.html">incio</a></li>
                     <li><a href="./servicios.html">Servicios</a></li>
                     <li><a href="#">Nosotros</a></li>
